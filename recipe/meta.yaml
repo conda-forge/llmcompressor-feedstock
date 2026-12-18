@@ -1,5 +1,5 @@
 {% set name = "llmcompressor" %}
-{% set version = "0.15.0" %}
+{% set version = "0.16.0" %}
 
 package:
   name: llmcompressor
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/l/llmcompressor/llmcompressor-{{ version }}.tar.gz
-  sha256: e11740c5b35bb53da3797200871ce8f25dc5308e047ff95bf5ffbe53cf34a785
+  sha256: 77e8420318a9c9248c0288aad4068c5350ccbf191fb294c92bd574175b5d5853
 
 build:
   entry_points:
